@@ -1,0 +1,16 @@
+{
+  "name": "anan-bot",
+  "version": "2.0.0",
+  "description": "夏目アンアン — 素描本＋遊戲對話框產生器（改寫自 Anan-s-Sketchbook-Chat-Box 與 manosaba_text_box）",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "fetch-assets": "node scripts/fetch-assets.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.100",
+    "discord.js": "^14.22.0",
+    "dotenv": "^16.4.5"
+  }
+}
