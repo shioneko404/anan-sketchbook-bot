@@ -5,12 +5,12 @@
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node index.js",
-    "fetch-assets": "node scripts/fetch-assets.js"
+    "start": "node index.js"
   },
   "dependencies": {
     "@napi-rs/canvas": "^0.1.100",
     "discord.js": "^14.22.0",
-    "dotenv": "^16.4.5"
+    "dotenv": "^16.4.5",
+    "redis": "^4.7.1"
   }
 }
